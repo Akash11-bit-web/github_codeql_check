@@ -17,3 +17,5 @@ def get_user():
     result = connection.execute(query)
 
     return str(result.fetchall())
+#
+#
